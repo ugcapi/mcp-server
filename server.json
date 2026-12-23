@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ugcapi/mcp-server",
-  "title": "UGC API",
-  "description": "Publish and schedule UGC videos, slideshows and images to TikTok and Instagram accounts.",
+  "title": "Social media MCP server by UGC API",
+  "description": "Social media MCP server: post to TikTok, Instagram, YouTube, LinkedIn and more from Claude.",
   "repository": {
     "url": "https://github.com/ugcapi/mcp-server",
     "source": "github"
   },
   "websiteUrl": "https://ugcapi.dev/docs/mcp/",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
